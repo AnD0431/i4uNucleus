@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perkhidmatan | i4uNucleus</title>
+    <meta name="description" content="Direktori perkhidmatan dalaman JKNT dan KKM serta perkhidmatan luaran agensi kerajaan.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css?v=20260927-nucleus-colors">
+    <link rel="stylesheet" href="css/perkhidmatan.css?v=20261004-tabs">
+    <script src="js/perkhidmatan.js?v=20261004-tabs" defer></script>
+</head>
+<body class="services-page">
+<header class="navbar">
+        <div class="container nav-container">
+
+            <!-- LOGO -->
+            <a href="index.html#utama" class="brand">
+                <div class="brand-logo">
+                    i4u
+                </div>
+
+                <div class="brand-details">
+                    <h2>Nucleus</h2>
+                    <p>Unit Latihan, Bahagian Pengurusan, Jabatan Kesihatan Negeri Terengganu</p>
+                </div>
+            </a>
+
+            <!-- NAVIGATION -->
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html#utama">Utama</a>
+                <a href="perkhidmatan.html" class="active" aria-current="page">Perkhidmatan</a>
+                <a href="index.html#hubungi">Hubungi</a>
+            </nav>
+
+            <!-- NAVIGATION ACTIONS -->
+            <div class="nav-actions">
+                <button class="search-btn" id="searchBtn" type="button" aria-label="Cari perkhidmatan">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+
+
+                <!-- <button class="login-btn" id="loginBtn" type="button">
+                    <i class="fa-solid fa-lock"></i>
+                    <span>Log Masuk</span>
+                </button>-->
+
+                <button class="menu-btn" id="menuBtn" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="navLinks">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+    <main class="services-main" id="perkhidmatan">
+        <section class="services-hero" aria-labelledby="services-title">
+            <div class="container">
+                <nav class="services-breadcrumb" aria-label="Jejak navigasi">
+                    <a href="index.html">Utama</a><span aria-hidden="true">/</span><span aria-current="page">Perkhidmatan</span>
+                </nav>
+                <div class="section-label">DIREKTORI PERKHIDMATAN</div>
+                <h1 id="services-title">Akses mudah.<br><span>Urusan lebih teratur.</span></h1>
+                <p class="services-lead">Himpunan perkhidmatan dalaman JKNT / KKM Terengganu dan portal agensi kerajaan untuk memudahkan urusan harian.</p>
+                <div class="services-category-links" role="tablist" aria-label="Kategori perkhidmatan">
+                    <button type="button" role="tab" id="tab-dalaman" aria-controls="dalaman" aria-selected="true" tabindex="0"><i class="fa-solid fa-building" aria-hidden="true"></i> Dalaman <span>11</span></button>
+                    <button type="button" role="tab" id="tab-luaran" aria-controls="luaran" aria-selected="false" tabindex="-1"><i class="fa-solid fa-globe" aria-hidden="true"></i> Luaran <span>9</span></button>
+                </div>
+            </div>
+        </section>
+        <div class="container">
+            <div class="services-search">
+                <label for="serviceSearch">Cari perkhidmatan</label>
+                <div class="services-search-field">
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                    <input type="search" id="serviceSearch" placeholder="Cari portal, hospital atau aplikasi…" autocomplete="off" aria-controls="dalaman" aria-describedby="serviceStatus">
+                </div>
+                <p class="services-status" id="serviceStatus" role="status" aria-live="polite">11 perkhidmatan dalaman disenaraikan.</p>
+            </div>
+            <!-- ISI PAUTAN: Masukkan URL sebenar pada href="" setiap kad. -->
+            <div class="services-panels">
+            <section class="service-section" id="dalaman" role="tabpanel" aria-labelledby="tab-dalaman" tabindex="0">
+                <div class="service-section-heading">
+                    <span class="service-section-icon"><i class="fa-solid fa-building" aria-hidden="true"></i></span>
+                    <div><h2 id="dalaman-title">Pautan Dalaman</h2><p>Portal, fasiliti dan urusan JKNT / KKM Terengganu.</p></div>
+                </div>
+                <div class="service-directory">
+                <a class="service-link-card" href="" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">
+                    <span class="service-link-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></span>
+                    <div class="service-link-copy"><h3>Portal Rasmi JKNT</h3><span class="service-link-status">Pautan belum ditetapkan</span></div>
+                    <i class="fa-solid fa-arrow-up-right-from-square service-link-arrow" aria-hidden="true"></i>
+                </a>
+                <a class="service-link-card" href="" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">
+                    <span class="service-link-icon"><i class="fa-solid fa-address-book" aria-hidden="true"></i></span>
+                    <div class="service-link-copy"><h3>Direktori Pegawai JKNT</h3><span class="service-link-status">Pautan belum ditetapkan</span></div>
+                    <i class="fa-solid fa-arrow-up-right-from-square service-link-arrow" aria-hidden="true"></i>
+                </a>
+                <a class="service-link-card" href="" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">
+                    <span class="service-link-icon"><i class="fa-solid fa-hospital" aria-hidden="true"></i></span>
+                    <div class="service-link-copy"><h3>Hospital Sultanah Nur Zahirah</h3><span class="service-link-status">Pautan belum ditetapkan</span></div>
+                    <i class="fa-solid fa-arrow-up-right-from-square service-link-arrow" aria-hidden="true"></i>
+                </a>
+                <a class="service-link-card" href="" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">
+                    <span class="service-link-icon"><i class="fa-solid fa-hospital" aria-hidden="true"></i></span>
+                    <div class="service-link-copy"><h3>Hospital Kemaman</h3><span class="service-link-status">Pautan belum ditetapkan</span></div>
+                    <i class="fa-solid fa-arrow-up-right-from-square service-link-arrow" aria-hidden="true"></i>
+                </a>
+                <a class="service-link-card" href="" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">
+                    <span class="service-link-icon"><i class="fa-solid fa-hospital" aria-hidden="true"></i></span>
+                    <div class="service-link-copy"><h3>Hospital Setiu</h3><span class="service-link-status">Pautan belum ditetapkan</span></div>
+                    <i class="fa-solid fa-arrow-up-right-from-square service-link-arrow" aria-hidden="true"></i>
+                </a>
+                <a class="service-link-card" href="" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">
+                    <span class="service-link-icon"><i class="fa-solid fa-hospital" aria-hidden="true"></i></span>
+                    <div class="service-link-copy"><h3>Hospital Besut</h3><span class="service-link-status">Pautan belum ditetapkan</span></div>
+                    <i class="fa-solid fa-arrow-up-right-from-square service-link-arrow" aria-hidden="true"></i>
+                </a>
+                <a class="service-link-card" href="" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">
+                    <span class="service-link-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></span>
+                    <div class="service-link-copy"><h3>Kementerian Kesihatan Malaysia</h3><span class="service-link-status">Pautan belum ditetapkan</span></div>
+                    <i class="fa-solid fa-arrow-up-right-from-square service-link-arrow" aria-hidden="true"></i>
+                </a>
+                <a class="service-link-card" href="" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">
+                    <span class="service-link-icon"><i class="fa-solid fa-headset" aria-hidden="true"></i></span>
+                    <div class="service-link-copy"><h3>Aduan@IT JKNT</h3><span class="service-link-status">Pautan belum ditetapkan</span></div>
+                    <i class="fa-solid fa-arrow-up-right-from-square service-link-arrow" aria-hidden="true"></i>
+                </a>
+                <a class="service-link-card" href="" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">
+                    <span class="service-link-icon"><i class="fa-solid fa-headset" aria-hidden="true"></i></span>
+                    <div class="service-link-copy"><h3>Aduan Kerosakan Peralatan ICT</h3><span class="service-link-status">Pautan belum ditetapkan</span></div>
+                    <i class="fa-solid fa-arrow-up-right-from-square service-link-arrow" aria-hidden="true"></i>
+                </a>
+                <a class="service-link-card" href="" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">
+                    <span class="service-link-icon"><i class="fa-solid fa-door-open" aria-hidden="true"></i></span>
+                    <div class="service-link-copy"><h3>Sistem Tempahan Bilik Mesyuarat</h3><span class="service-link-status">Pautan belum ditetapkan</span></div>
+                    <i class="fa-solid fa-arrow-up-right-from-square service-link-arrow" aria-hidden="true"></i>
+                </a>
+                <a class="service-link-card" href="" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">
+                    <span class="service-link-icon"><i class="fa-solid fa-car" aria-hidden="true"></i></span>
+                    <div class="service-link-copy"><h3>Sistem e-Kenderaan</h3><span class="service-link-status">Pautan belum ditetapkan</span></div>
+                    <i class="fa-solid fa-arrow-up-right-from-square service-link-arrow" aria-hidden="true"></i>
+                </a>
+                </div>
+            </section>
+            <section class="service-section service-section-external" id="luaran" role="tabpanel" aria-labelledby="tab-luaran" tabindex="0" hidden>
+                <div class="service-section-heading">
+                    <span class="service-section-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></span>
+                    <div><h2 id="luaran-title">Pautan Luaran</h2><p>Portal dan aplikasi agensi kerajaan.</p></div>
+                </div>
+                <div class="service-directory">
+                <a class="service-link-card" href="" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">
+                    <span class="service-link-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></span>
+                    <div class="service-link-copy"><h3>MyGovernment</h3><span class="service-link-status">Pautan belum ditetapkan</span></div>
+                    <i class="fa-solid fa-arrow-up-right-from-square service-link-arrow" aria-hidden="true"></i>
+                </a>
+                <a class="service-link-card" href="" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">
+                    <span class="service-link-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></span>
+                    <div class="service-link-copy"><h3>Jabatan Perkhidmatan Awam - JPA</h3><span class="service-link-status">Pautan belum ditetapkan</span></div>
+                    <i class="fa-solid fa-arrow-up-right-from-square service-link-arrow" aria-hidden="true"></i>
+                </a>
+                <a class="service-link-card" href="" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">
+                    <span class="service-link-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></span>
+                    <div class="service-link-copy"><h3>Kementerian Digital</h3><span class="service-link-status">Pautan belum ditetapkan</span></div>
+                    <i class="fa-solid fa-arrow-up-right-from-square service-link-arrow" aria-hidden="true"></i>
+                </a>
+                <a class="service-link-card" href="" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">
+                    <span class="service-link-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></span>
+                    <div class="service-link-copy"><h3>Suruhanjaya Perkhidmatan Awam - SPA</h3><span class="service-link-status">Pautan belum ditetapkan</span></div>
+                    <i class="fa-solid fa-arrow-up-right-from-square service-link-arrow" aria-hidden="true"></i>
+                </a>
+                <a class="service-link-card" href="" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">
+                    <span class="service-link-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></span>
+                    <div class="service-link-copy"><h3>ePerolehan</h3><span class="service-link-status">Pautan belum ditetapkan</span></div>
+                    <i class="fa-solid fa-arrow-up-right-from-square service-link-arrow" aria-hidden="true"></i>
+                </a>
+                <a class="service-link-card" href="" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">
+                    <span class="service-link-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></span>
+                    <div class="service-link-copy"><h3>LHDN MyTax/e-Filing</h3><span class="service-link-status">Pautan belum ditetapkan</span></div>
+                    <i class="fa-solid fa-arrow-up-right-from-square service-link-arrow" aria-hidden="true"></i>
+                </a>
+                <a class="service-link-card" href="" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">
+                    <span class="service-link-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></span>
+                    <div class="service-link-copy"><h3>DDMS 2.0</h3><span class="service-link-status">Pautan belum ditetapkan</span></div>
+                    <i class="fa-solid fa-arrow-up-right-from-square service-link-arrow" aria-hidden="true"></i>
+                </a>
+                <a class="service-link-card" href="" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">
+                    <span class="service-link-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></span>
+                    <div class="service-link-copy"><h3>MyHealth</h3><span class="service-link-status">Pautan belum ditetapkan</span></div>
+                    <i class="fa-solid fa-arrow-up-right-from-square service-link-arrow" aria-hidden="true"></i>
+                </a>
+                <a class="service-link-card" href="" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">
+                    <span class="service-link-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></span>
+                    <div class="service-link-copy"><h3>Infosihat</h3><span class="service-link-status">Pautan belum ditetapkan</span></div>
+                    <i class="fa-solid fa-arrow-up-right-from-square service-link-arrow" aria-hidden="true"></i>
+                </a>
+                </div>
+            </section>
+            </div>
+            <p class="services-empty" id="servicesEmpty" hidden>Tiada perkhidmatan ditemui. Cuba kata carian lain.</p>
+        </div>
+    </main>
+    <footer class="services-footer">
+        <div class="container">
+            <p>© <span id="currentYear">2026</span> Unit Latihan, Bahagian Pengurusan, Jabatan Kesihatan Negeri Terengganu.</p>
+            <a href="index.html#hubungi">Kembali ke laman utama</a>
+        </div>
+    </footer>
+</body>
+</html>
